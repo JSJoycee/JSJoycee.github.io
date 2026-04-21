@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sikha Joycee Portfolio</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+font-family: 'Segoe UI', sans-serif;
+scroll-behavior:smooth;
+background:#f5f7fb;
+}
+
+/* NAVBAR */
+
+.navbar{
+background:linear-gradient(90deg,#ff512f,#dd2476);
+}
+
+/* HERO */
+
+.hero{
+background:linear-gradient(135deg,#667eea,#764ba2,#ff758c);
+color:white;
+padding:140px 20px;
+text-align:center;
+}
+
+.hero h1{
+font-size:40px;
+font-weight:bold;
+}
+
+.hero p{
+font-size:18px;
+}
+
+/* SECTION TITLES */
+
+.section-title{
+font-weight:bold;
+margin-bottom:40px;
+color:#333;
+}
+
+/* SKILLS */
+
+.skills span{
+display:inline-block;
+margin:8px;
+padding:10px 18px;
+border-radius:25px;
+color:white;
+font-weight:500;
+transition:0.3s;
+}
+
+.skills span:nth-child(1){background:#ff6a00;}
+.skills span:nth-child(2){background:#00b09b;}
+.skills span:nth-child(3){background:#ff416c;}
+.skills span:nth-child(4){background:#0072ff;}
+.skills span:nth-child(5){background:#9d50bb;}
+.skills span:nth-child(6){background:#00c6ff;}
+.skills span:nth-child(7){background:#f7971e;}
+.skills span:nth-child(8){background:#7f00ff;}
+
+.skills span:hover{
+transform:scale(1.1);
+}
+
+/* PROJECT CARD */
+
+.project-card{
+border:none;
+border-radius:15px;
+transition:0.4s;
+background:white;
+}
+
+.project-card:hover{
+transform:translateY(-10px);
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* EDUCATION TABLE */
+
+.table{
+background:white;
+border-radius:10px;
+overflow:hidden;
+}
+
+/* CONTACT */
+
+.contact-box{
+background:white;
+padding:40px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* FOOTER */
+
+footer{
+margin-top:40px;
+background:linear-gradient(90deg,#667eea,#764ba2);
+color:white;
+padding:20px;
+text-align:center;
+}
+
+.btn-custom{
+background:#ff512f;
+color:white;
+border:none;
+}
+
+.btn-custom:hover{
+background:#dd2476;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+
+<div class="container">
+
+<a class="navbar-brand fw-bold">Joycee</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+<li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+<li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+
+</ul>
+
+</div>
+</div>
+</nav>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h1>Sikha Joycee</h1>
+
+<h4>Computer Science Student</h4>
+
+<p>
+Motivated Computer Science undergraduate passionate about programming,
+problem solving and building web applications.
+</p>
+
+<button class="btn btn-light mt-3" onclick="scrollToContact()">Hire Me</button>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section id="about" class="container py-5">
+
+<h2 class="text-center section-title">About Me</h2>
+
+<p class="text-center">
+
+Motivated Computer Science undergraduate with a strong foundation in
+object-oriented programming, problem solving and web development.
+Interested in building logical and scalable software solutions and
+continuously learning new technologies.
+
+</p>
+
+</section>
+
+
+<!-- SKILLS -->
+
+<section id="skills" class="py-5 bg-light">
+
+<div class="container">
+
+<h2 class="text-center section-title">Technical Skills</h2>
+
+<div class="skills text-center">
+
+<span>Java</span>
+<span>C</span>
+<span>C++</span>
+<span>Python</span>
+<span>SQL</span>
+<span>HTML5</span>
+<span>CSS3</span>
+<span>OOP</span>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PROJECT -->
+
+<section id="projects" class="container py-5">
+
+<h2 class="text-center section-title">Projects</h2>
+
+<div class="row justify-content-center">
+
+<div class="col-md-6">
+
+<div class="card project-card text-center p-3">
+
+<div class="card-body">
+
+<h4 class="card-title">Health Care Management System</h4>
+
+<p>
+
+Software system developed for managing patient records,
+appointments and hospital information efficiently.
+
+</p>
+
+<button class="btn btn-custom">View Project</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- EDUCATION -->
+
+<section id="education" class="py-5 bg-light">
+
+<div class="container">
+
+<h2 class="text-center section-title">Education</h2>
+
+<table class="table table-bordered text-center">
+
+<thead class="table-dark">
+
+<tr>
+<th>Degree</th>
+<th>Institute</th>
+<th>Year</th>
+<th>GPA</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+<td>B.Tech CSE</td>
+<td>Vignan University</td>
+<td>2024 – Present</td>
+<td>7.04</td>
+</tr>
+
+<tr>
+<td>HSC (MPC)</td>
+<td>Sree Mahitha Academy</td>
+<td>2024</td>
+<td>8.3</td>
+</tr>
+
+<tr>
+<td>SSC</td>
+<td>St John's English Medium School</td>
+<td>2022</td>
+<td>8.4</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact" class="container py-5">
+
+<h2 class="text-center section-title">Contact</h2>
+
+<div class="row justify-content-center">
+
+<div class="col-md-6 contact-box text-center">
+
+<p><b>Phone:</b> 7093164162</p>
+<p><b>Email:</b> jsikhajoycee@gmail.com</p>
+
+<button class="btn btn-custom" onclick="showMessage()">Send Message</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>© 2026 Sikha Joycee | Portfolio</p>
+
+</footer>
+
+
+<script>
+
+function scrollToContact(){
+document.getElementById("contact").scrollIntoView({behavior:"smooth"});
+}
+
+function showMessage(){
+alert("Thank you for visiting my portfolio!");
+}
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
